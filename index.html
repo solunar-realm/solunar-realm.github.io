@@ -2,16 +2,136 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>明风制作组协作站已搬家</title>
+<title>明风制作组 · 全面战争：三国 大型剧本 mod</title>
+<meta name="description" content="明风制作组的《全面战争：三国》大型剧本 mod：甲申之变、元末、绍宋、九州志，以及即将推出的明末三部曲。">
+<link rel="icon" href="img/logo.png">
 <script>
-  // 2026-12-16：协作站搬到 Cloudflare Pages（私有，要登录）。旧链接带着路径、参数一起跳过去。
-  location.replace('https://solunar-realm.pages.dev' + location.pathname + location.search + location.hash);
+  // Links to the former site (?tab=..., the login's ?next=, the invite #team_sync, or any sub-path) go on to the
+  // private collaboration site; the plain address shows this page.
+  (function () {
+    var l = location, old = /[?&](tab|next|sub|person)=/.test(l.search) || /team_sync=/.test(l.hash);
+    if (old) l.replace('https://solunar-realm.pages.dev/'.replace(/\/$/, '') + l.pathname + l.search + l.hash);
+  })();
 </script>
-<meta http-equiv="refresh" content="0; url=https://solunar-realm.pages.dev/">
+<link rel="stylesheet" href="style.css">
 </head>
-<body style="font-family: system-ui, sans-serif; padding: 2em; color: #333">
-  协作站已搬到 <a href="https://solunar-realm.pages.dev/">https://solunar-realm.pages.dev/</a>，正在跳转……
+<body>
+<header class="top">
+  <a class="brand" href="#"><img src="img/logo.png" alt=""><span>明风制作组</span></a>
+  <nav><a href="#jiashen">甲申之变</a><a href="#yuanmo">元末</a><a href="#shaosong">绍宋</a><a href="#piaomiao">九州志</a><a href="#trilogy">明末三部曲</a></nav>
+  <a class="btn" href="https://solunar-realm.pages.dev/">组员入口 →</a>
+</header>
+
+<section class="hero" style="background-image:url('img/jiashen/cover.webp')">
+  <div class="hero-inner">
+    <img class="hero-logo" src="img/logo.png" alt="明风制作组">
+    <h1>明风制作组</h1>
+    <p>《全面战争：三国》的大型剧本 mod：把三国换成明末、元末、南宋与九州，重做人物、势力、地图、兵种与剧情。</p>
+    <div class="hero-actions">
+      <a class="btn" href="#works">看作品</a>
+      <a class="btn ghost" href="https://solunar-realm.pages.dev/">组员入口（需登录）</a>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section id="works" class="section">
+    <h2>已发布作品</h2>
+    
+    <article class="mod" id="jiashen">
+      <div class="cover" style="background-image:url('img/jiashen/cover.webp')">
+        <div class="cover-text">
+          <div class="era">1644 · 明末</div>
+          <h3>甲申之变</h3>
+          <div class="tagline">京师陷落，天下四分</div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="intro">崇祯十七年三月，李自成攻破北京，崇祯帝自缢煤山。南京拥立福王，清军入关据守北京，大顺西撤，大西入川，江淮四镇、湖广、两广与西南诸藩各怀心思。你可以从弘光朝廷、清廷、大顺、大西以及各地督抚藩镇出发，在乱世中守住半壁，或者改写天下的走向。</p>
+        <ul class="features"><li>明末人物、势力与地盘，按史料重排的开局</li><li>大势时间线、国策与政令、剧情事件与抉择</li><li>明、清、顺、西各具特色的兵种体系与专属兵牌</li><li>时代志与人物传</li></ul>
+        <div class="people"><figure class="person"><img loading="lazy" src="img/jiashen/p1.webp" alt="朱由崧"><figcaption>朱由崧</figcaption></figure><figure class="person"><img loading="lazy" src="img/jiashen/p2.webp" alt="史可法"><figcaption>史可法</figcaption></figure><figure class="person"><img loading="lazy" src="img/jiashen/p3.webp" alt="多尔衮"><figcaption>多尔衮</figcaption></figure><figure class="person"><img loading="lazy" src="img/jiashen/p4.webp" alt="吴三桂"><figcaption>吴三桂</figcaption></figure><figure class="person"><img loading="lazy" src="img/jiashen/p5.webp" alt="李自成"><figcaption>李自成</figcaption></figure><figure class="person"><img loading="lazy" src="img/jiashen/p6.webp" alt="张献忠"><figcaption>张献忠</figcaption></figure><figure class="person"><img loading="lazy" src="img/jiashen/p7.webp" alt="秦良玉"><figcaption>秦良玉</figcaption></figure><figure class="person"><img loading="lazy" src="img/jiashen/p8.webp" alt="郑芝龙"><figcaption>郑芝龙</figcaption></figure></div>
+        <div class="acts"><img loading="lazy" src="img/jiashen/act_1.webp" alt=""><img loading="lazy" src="img/jiashen/act_2.webp" alt=""><img loading="lazy" src="img/jiashen/act_3.webp" alt=""><img loading="lazy" src="img/jiashen/act_4.webp" alt=""></div>
+        <a class="btn ghost" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3846558302" target="_blank" rel="noopener">Steam 创意工坊订阅</a>
+      </div>
+    </article>
+    <article class="mod" id="yuanmo">
+      <div class="cover" style="background-image:url('img/yuanmo/cover.webp')">
+        <div class="cover-text">
+          <div class="era">1360 · 元末</div>
+          <h3>元末</h3>
+          <div class="tagline">红巾天下，群雄逐鹿</div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="intro">元廷仍据北方，红巾起义改变了天下形势，江南群雄正在争夺城池、钱粮与人心。你可以扮演朱元璋、陈友谅、张士诚、元廷、察罕帖木儿、韩林儿等势力，各家的兵种体系、地理处境与发展条件各不相同，走出自己的统一之路。</p>
+        <ul class="features"><li>元末人物、势力、城池布局与兵种体系，专属兵牌、旗帜、开场视频和史事插图</li><li>国策与政令、势力特色和史事选择</li><li>钞法、漕运、天朝关系等时代机制与大区治理</li><li>分类别展示的科技树</li></ul>
+        <div class="people"><figure class="person"><img loading="lazy" src="img/yuanmo/p1.webp" alt="朱元璋"><figcaption>朱元璋</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuanmo/p2.webp" alt="陈友谅"><figcaption>陈友谅</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuanmo/p3.webp" alt="张士诚"><figcaption>张士诚</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuanmo/p4.webp" alt="察罕帖木儿"><figcaption>察罕帖木儿</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuanmo/p5.webp" alt="方国珍"><figcaption>方国珍</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuanmo/p6.webp" alt="明玉珍"><figcaption>明玉珍</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuanmo/p7.webp" alt="韩林儿"><figcaption>韩林儿</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuanmo/p8.webp" alt="徐达"><figcaption>徐达</figcaption></figure></div>
+        <div class="acts"><img loading="lazy" src="img/yuanmo/act_1.webp" alt=""><img loading="lazy" src="img/yuanmo/act_2.webp" alt=""><img loading="lazy" src="img/yuanmo/act_3.webp" alt=""><img loading="lazy" src="img/yuanmo/act_4.webp" alt=""></div>
+        <a class="btn ghost" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3831158205" target="_blank" rel="noopener">Steam 创意工坊订阅</a>
+      </div>
+    </article>
+    <article class="mod" id="shaosong">
+      <div class="cover" style="background-image:url('img/shaosong/cover.webp')">
+        <div class="cover-text">
+          <div class="era">1127 · 南宋</div>
+          <h3>绍宋</h3>
+          <div class="tagline">宋可亡，天下不可亡</div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="intro">靖康之后，山河破碎。行在需要重整朝廷与御营，东京留守与两河义军仍在支撑战线，关西诸军各有主张，金军则继续向南推进。以小说《绍宋》的世界与宋金之争为背景，你可以置身赵玖的行在，面对中兴与朝局的抉择，也可以从其他势力出发，在战争、内政与外交之间寻找自己的道路。</p>
+        <ul class="features"><li>宋金对峙与多方势力，各自的人物、地盘与兵种</li><li>朝廷与中兴：朝议、改革、迁都与人事</li><li>国策、政令与史事选择</li><li>城市治理、关隘通行与周边关系</li></ul>
+        <div class="people"><figure class="person"><img loading="lazy" src="img/shaosong/p1.webp" alt="赵玖"><figcaption>赵玖</figcaption></figure><figure class="person"><img loading="lazy" src="img/shaosong/p2.webp" alt="岳飞"><figcaption>岳飞</figcaption></figure><figure class="person"><img loading="lazy" src="img/shaosong/p3.webp" alt="韩世忠"><figcaption>韩世忠</figcaption></figure><figure class="person"><img loading="lazy" src="img/shaosong/p4.webp" alt="梁红玉"><figcaption>梁红玉</figcaption></figure><figure class="person"><img loading="lazy" src="img/shaosong/p5.webp" alt="宗泽"><figcaption>宗泽</figcaption></figure><figure class="person"><img loading="lazy" src="img/shaosong/p6.webp" alt="李纲"><figcaption>李纲</figcaption></figure><figure class="person"><img loading="lazy" src="img/shaosong/p7.webp" alt="完颜兀术"><figcaption>完颜兀术</figcaption></figure><figure class="person"><img loading="lazy" src="img/shaosong/p8.webp" alt="粘罕"><figcaption>粘罕</figcaption></figure></div>
+        <div class="acts"><img loading="lazy" src="img/shaosong/act_1.webp" alt=""><img loading="lazy" src="img/shaosong/act_2.webp" alt=""><img loading="lazy" src="img/shaosong/act_3.webp" alt=""><img loading="lazy" src="img/shaosong/act_4.webp" alt=""></div>
+        <a class="btn ghost" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3846533247" target="_blank" rel="noopener">Steam 创意工坊订阅</a>
+      </div>
+    </article>
+    <article class="mod" id="piaomiao">
+      <div class="cover" style="background-image:url('img/piaomiao/act_1.webp')">
+        <div class="cover-text">
+          <div class="era">共帝元年 · 九州缥缈录</div>
+          <h3>九州志</h3>
+          <div class="tagline">胤末乱世，铁甲依然在</div>
+        </div>
+      </div>
+      <div class="body">
+        <p class="intro">共帝元年七月，胤朝名存实亡。新帝坐在天启城里，实权握在长公主和辰月国师手中；威武王嬴无翳退回九原，楚卫沿青衣江筑起卫城，下唐靠着宛州商会的钱左右逢源。天启城里，姬野、吕归尘几个少年刚刚结成乱世同盟。你可以扮演乱世同盟、胤室、离、楚卫、淳、下唐、晋北，在东陆与北陆之间重写胤末的历史。</p>
+        <ul class="features"><li>全新九州地图：东陆四州与北陆三州，共 289 个地区</li><li>天驱、辰月等组织与九州人物</li><li>史事、抉择与胜利任务</li><li>专属兵种、装备与旗徽</li></ul>
+        <div class="people"><figure class="person"><img loading="lazy" src="img/piaomiao/p1.webp" alt="姬野"><figcaption>姬野</figcaption></figure><figure class="person"><img loading="lazy" src="img/piaomiao/p2.webp" alt="吕归尘"><figcaption>吕归尘</figcaption></figure><figure class="person"><img loading="lazy" src="img/piaomiao/p3.webp" alt="羽然"><figcaption>羽然</figcaption></figure><figure class="person"><img loading="lazy" src="img/piaomiao/p4.webp" alt="嬴无翳"><figcaption>嬴无翳</figcaption></figure><figure class="person"><img loading="lazy" src="img/piaomiao/p5.webp" alt="白瞬"><figcaption>白瞬</figcaption></figure><figure class="person"><img loading="lazy" src="img/piaomiao/p6.webp" alt="雷千叶"><figcaption>雷千叶</figcaption></figure><figure class="person"><img loading="lazy" src="img/piaomiao/p7.webp" alt="百里景洪"><figcaption>百里景洪</figcaption></figure><figure class="person"><img loading="lazy" src="img/piaomiao/p8.webp" alt="项空月"><figcaption>项空月</figcaption></figure></div>
+        <div class="acts"><img loading="lazy" src="img/piaomiao/act_1.webp" alt=""><img loading="lazy" src="img/piaomiao/act_2.webp" alt=""><img loading="lazy" src="img/piaomiao/act_3.webp" alt=""><img loading="lazy" src="img/piaomiao/act_4.webp" alt=""></div>
+        <a class="btn ghost" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3832270708" target="_blank" rel="noopener">Steam 创意工坊订阅</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="trilogy" class="section trilogy">
+    <h2>即将推出 · 明末三部曲</h2>
+    <p class="lead">帝国余晖 · 甲申之变 · 天崩地解：从大明还有一搏之力的崇祯九年，到京师陷落的甲申之变，再到南明最后的较量。</p>
+    <div class="up-grid">
+      <article class="upcoming">
+        <div class="up-head"><div><div class="era">1636 · 崇祯九年</div><h3>帝国余晖</h3></div>
+          <span class="eta">预计元旦更新</span></div>
+        <p class="intro">崇祯九年，皇太极改国号为清、称帝于盛京；中原流寇连年不绝，朝廷在辽东与中原两线作战，内外交困。这一部从大明还有一搏之力的时候开始。</p>
+        <ul class="features"><li>计划中的势力：崇祯朝廷、关宁辽军、洪承畴与孙传庭的秦军、秦良玉的白杆兵、沐府滇军、郑氏海师、荆襄左军，以及大顺、大西、大清、朝鲜、蒙古诸部与各地藩王</li><li>计划中的兵种线：京营与勇卫营、九边镇兵、天雄军、关宁军、白杆兵、东江镇、火器与炮营等</li></ul>
+        <div class="people"><figure class="person"><img loading="lazy" src="img/yuhui/p1.webp" alt="孙可望"><figcaption>孙可望</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuhui/p2.webp" alt="孙承宗"><figcaption>孙承宗</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuhui/p3.webp" alt="张献忠"><figcaption>张献忠</figcaption></figure><figure class="person"><img loading="lazy" src="img/yuhui/p4.webp" alt="李自成"><figcaption>李自成</figcaption></figure></div>
+      </article>
+      <article class="upcoming">
+        <div class="up-head"><div><div class="era">南明 · 顺治年间</div><h3>天崩地解</h3></div>
+          <span class="eta">预计一月末更新</span></div>
+        <p class="intro">清军南下之后，南明诸王相继败亡，天下却还没有定局：大西余部入滇联明，郑氏据海，夔东诸营坚守山中，江南义师此起彼伏。明末三部曲的最后一部，讲的是这场最后的较量。</p>
+        
+        <div class="people"><figure class="person"><img loading="lazy" src="img/tianbeng/p1.webp" alt="国姓成功"><figcaption>国姓成功</figcaption></figure><figure class="person"><img loading="lazy" src="img/tianbeng/p2.webp" alt="张煌言"><figcaption>张煌言</figcaption></figure><figure class="person"><img loading="lazy" src="img/tianbeng/p3.webp" alt="李定国"><figcaption>李定国</figcaption></figure><figure class="person"><img loading="lazy" src="img/tianbeng/p4.webp" alt="李来亨"><figcaption>李来亨</figcaption></figure><figure class="person"><img loading="lazy" src="img/tianbeng/p5.webp" alt="洪承畴"><figcaption>洪承畴</figcaption></figure><figure class="person"><img loading="lazy" src="img/tianbeng/p6.webp" alt="福临"><figcaption>福临</figcaption></figure></div>
+      </article></div>
+  </section>
+</main>
+
+<footer>
+  <div>致谢：火药之路制作组、兵戈天下制作组、淝水之后制作组、骑砍无敌暴龙兽</div>
+  <div class="foot-row">
+    <span>明风制作组 · 《全面战争：三国》爱好者 mod，与 Creative Assembly 无关</span>
+    <a class="btn small" href="https://solunar-realm.pages.dev/">组员入口 →</a>
+  </div>
+</footer>
 </body>
 </html>

@@ -1,5 +1,6 @@
 # solunar-realm.github.io
 
-明风制作组协作站 2026-12-16 起搬到 Cloudflare Pages：<https://solunar-realm.pages.dev/>（需要登录）。
+明风制作组的公开作品展示页：<https://solunar-realm.github.io/>。
 
-这个仓库只放跳转页：旧网址 `https://solunar-realm.github.io/...` 带着路径和参数跳到新网址。网站源码在私有仓库里。
+- 组员的协作站是私有的，在 <https://solunar-realm.pages.dev/>（需要登录）。旧的站内链接（`?tab=...`、`/armours/` 等）会自动转过去。
+- 这个页面由工作区的 `tools/showcase/build_showcase.py` 生成：只放已经发布或公开过的素材（立绘、载入画、开场动画截图、三部曲宣传片的立绘）。不要在这里放未发布的设计和团队数据。
