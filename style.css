@@ -55,7 +55,7 @@ a { color:inherit; }
 .newsbar:hover .nb-more { color:var(--gold); }
 .team-group { margin-bottom:26px; }
 .team-group h3 { font-size:20px; color:var(--paper); margin-bottom:12px; }
-.members { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:14px; }
+.members { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:14px; }
 .member { margin:0; display:flex; align-items:center; gap:12px; background:var(--ink2); border:1px solid rgba(201,162,79,.18); border-radius:14px; padding:10px 12px; }
 .member img { width:52px; height:52px; border-radius:50%; object-fit:cover; flex:none; box-shadow:0 0 0 1px rgba(201,162,79,.5); }
 .member figcaption { display:flex; flex-direction:column; line-height:1.35; }
